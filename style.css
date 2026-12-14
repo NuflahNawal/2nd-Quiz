@@ -1,0 +1,120 @@
+*{
+    box-sizing: border-box;
+}
+body {
+    /* background-color: burlywood; */
+    background-image: url(img/black.jpg);
+    background-repeat: no-repeat;
+    /* background-position: center; */
+    background-size: cover;
+}
+
+label:hover {
+    cursor: pointer;
+    color: #595a5b;
+}
+label {
+    margin: 8px;
+    color: white;
+}
+
+.color {
+    width: 10px;
+    height: 10px;
+    background-color: white;
+}
+
+#quizContainer {
+    border-color: #222323;
+    border-width: 4px;
+    background-color:rgb(74, 75, 75);
+    text-align: justify;
+    padding: 30px;
+}
+
+.card {
+    background: #fff;
+    width: 100%;
+    max-width: 520px;
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+.progress {
+    height: 8px;
+    background: #eee;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 8px;
+}
+
+button {
+    background-color: #0d0d0e;
+    color: white;
+    width: 200px;
+    
+}
+button:hover {
+    background-color: #3e3f40;
+}
+
+.h1{
+    font-size: 3rem;
+    color: #0d0d0e;
+}
+.container2{
+    background-color:rgb(74, 75, 75);
+    border: 3px solid rgb(22, 22, 22);
+    
+}
+
+.btn{
+    padding: 10px 40px 10px 40px;
+}
+
+.result {
+    color: white;
+}
+
+.percent-circle {
+    --p: 0;
+    width: 160px;
+    height: 160px;
+    margin: 24px auto;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+        radial-gradient(closest-side, rgb(74, 75, 75) 78%, transparent 80%),
+        conic-gradient(#ffffff calc(var(--p) * 1%), #0d0d0e 0);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.percent-circle span {
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: white;
+}
+
+.percent-bar {
+    width: 100%;
+    height: 10px;
+    background: #0d0d0e;
+    border: 2px solid #222323;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.percent-fill {
+    height: 100%;
+    background: #ffffff;
+    border-radius: 6px;
+    transition: width 1s ease;
+}
+
+.result-msg {
+    margin-top: 16px;
+    color: #c9caca;
+    font-size: 1.1rem;
+}
